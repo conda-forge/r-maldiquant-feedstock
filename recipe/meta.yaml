@@ -3,7 +3,7 @@
 
 package:
   name: r-maldiquant
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: fd094f0ea1a163ad1bd290e789ad827a76075d82ae5ce8a8e53a7095a7479383
 
 build:
-  number: 2
+  number: 3
   rpaths:
     - lib/R/lib/
     - lib/
